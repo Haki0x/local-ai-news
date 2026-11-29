@@ -4,138 +4,6 @@
   },
   "headlines": [
     {
-      "text": "NVIDIA launches PAIR beta: a Personal AI Router that pools home PCs for local LLM inference",
-      "source": "The Verge",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Ollama 0.33.3 brings multimodal Gemma 4 (images and audio) to Apple Silicon's MLX engine",
-      "source": "GitHub",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Lenovo ThinkCentre X Ultra: 1.6-liter Ryzen AI Max+ PRO 495 mini PC with 128GB unified memory, clusterable four-deep to 512GB",
-      "source": "Yahoo Tech",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "AMD unveils Threadripper Halo Station at IFA: a liquid-cooled workstation targeting trillion-parameter local inference",
-      "source": "Tech Times",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Epic Games CEO Tim Sweeney compares the component shortage to the 1983 video game crash; expects 3+ more years of tight memory supply",
-      "source": "Tech4Gamers",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Malaysia's APU opens first university lab powered by NVIDIA DGX Spark, serving up to 200B-parameter models locally",
-      "source": "The Star",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Triple-bottom-line sustainability of language models for edge AI: quantized LLMs beat natively trained SLMs",
-      "source": "arXiv",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Sequential beats joint: on the interplay between on-policy distillation and RLVR",
-      "source": "arXiv",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Unsloth ships Dynamic 2.0 GGUF quants of Qwen3.8-Flash-Next (177B multimodal MoE)",
-      "source": "Hugging Face",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Community merge Friday: DavidAU's kitchen-sink fuse of Qwen3.8-27B lands as TURBO MTP GGUF",
-      "source": "Hugging Face",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "AirLLM: open-source layer streaming runs full-precision 70B models on a 4GB VRAM GPU",
-      "source": "PulseAugur",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Show HN: ActraDeck puts risky coding-agent actions back in front of a human",
-      "source": "Hacker News",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "AI compute provider Nscale seeks $3.5B in pre-IPO financing, with NVIDIA leading a $2B tranche",
-      "source": "TechCrunch",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "ByteDance secures $29.6 billion syndicated loan in AI push",
-      "source": "Reuters",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Bloomberg: AI is eroding the first rung of the tech job ladder",
-      "source": "YouTube - Bloomberg Technology",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Rai brings AI on air: 'Codice' debuts Ipazia, an AI avatar that dialogues with guests in real time",
-      "source": "Affaritaliani",
-      "date": "2026-09-05",
-      "issue": 9
-    },
-    {
-      "text": "Ollama v0.34.0-rc1 serves Ollama-hosted models directly inside ChatGPT Desktop",
-      "source": "GitHub",
-      "date": "2026-09-06",
-      "issue": 10
-    },
-    {
-      "text": "GMKtec EVO-X5 Pro debuts at IFA: 192GB unified-memory mini PC claimed to run 300B-parameter models locally",
-      "source": "TakeToNews",
-      "date": "2026-09-06",
-      "issue": 10
-    },
-    {
-      "text": "Minisforum MS-S1 MAX-P495 and N5 MAX-P495 bring 192GB Gorgon Halo to rackable local-AI boxes",
-      "source": "Nanobyte",
-      "date": "2026-09-06",
-      "issue": 10
-    },
-    {
-      "text": "Jane Street Capital leads $1.5B into Fluidstack at an $18B valuation",
-      "source": "Value Add VC",
-      "date": "2026-09-06",
-      "issue": 10
-    },
-    {
-      "text": "llama.cpp ships daily builds b10817-b10825 with SYCL memtrace, --log-jsonl and embedded UI assets",
-      "source": "GitHub",
-      "date": "2026-09-06",
-      "issue": 10
-    },
-    {
-      "text": "Unfolding the Leech lattice: fused multi-shell decoding and VRAM layouts for 2-bit LLM weights",
-      "source": "arXiv",
-      "date": "2026-09-06",
-      "issue": 10
-    },
-    {
       "text": "XMerge compresses LLM depth with training-free cross-axis layer merging",
       "source": "arXiv",
       "date": "2026-09-06",
@@ -12002,6 +11870,138 @@
       "source": "Tech.eu",
       "date": "2026-11-28",
       "issue": 68
+    },
+    {
+      "text": "NVIDIA's RTX Spark compact desktops land from ASUS, Dell and MSI for local AI",
+      "source": "Mondo News",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Strata 0.2.23 hits 360 tokens/s on RTX 5090 with DFlash 2 speculative decoding",
+      "source": "Joho no Todai",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Ollama v0.40.20-rc0 released with bumped llama-server",
+      "source": "GitHub",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Intel Razor Lake-AX: first package photos show on-package LPDDR, up to 192 GB with MoB",
+      "source": "HotHardware",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Orma: cognitive memory for local LLMs with zero query-time calls",
+      "source": "Product Hunt",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Lookers v1.2: fifteen open vision-language 'looker' models on nine bases (Qwen3.5, Gemma 4 and more)",
+      "source": "HuggingFace",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "OCC-4B: Apache-2.0 Qwen3.5-4B fine-tune for multi-turn assistant and tool use, full GGUF lineup",
+      "source": "HuggingFace",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Show HN: WebBrain - open-source browser agent for local LLMs",
+      "source": "GitHub",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Show HN: Preflight CLI - a local scanner for AI coding agent skills",
+      "source": "Hacker News",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Show HN: Compunity - local LLM with monitoring",
+      "source": "Hacker News",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Community consensus forms on harnesses for long autonomous local coding tasks",
+      "source": "r/LocalLLaMA",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "n8n 2.50.3 ships a unified agent activity trace",
+      "source": "n8n",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Weimob buys 5,000 Nvidia RTX PRO 5500 GPUs (84 GB GDDR7) for its own AI cluster",
+      "source": "Innopark IT",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Benchmarks rank five RTX PRO Blackwell cards (16-96 GB) for local AI workloads",
+      "source": "Frontier Models",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "ShowNow: fine-grained speculative streaming cuts world-model latency from 620 to 208 ms",
+      "source": "HuggingFace",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Uncensored DeepSeek V4.1 Flash 1017: cheapest/fastest API comparison published",
+      "source": "HuggingFace",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Show HN: interactive model benchmarks from routing real development work",
+      "source": "Hacker News",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Agon closes ~$70M Series A at a $450M valuation led by Northzone",
+      "source": "AI Funding Tracker",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Italy gets its first national data center guidelines as MIMIT sends framework to regions",
+      "source": "StartupItalia",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Polytechnic of Turin counts 722 social-impact innovative startups in Italy",
+      "source": "StartupItalia",
+      "date": "2026-11-29",
+      "issue": 69
+    },
+    {
+      "text": "Paul Graham on why startup partnerships are 'a waste of time'",
+      "source": "StartupItalia",
+      "date": "2026-11-29",
+      "issue": 69
     }
   ]
 }

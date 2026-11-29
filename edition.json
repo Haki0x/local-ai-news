@@ -1,50 +1,50 @@
 {
-  "issue_no": 68,
-  "date_iso": "2026-11-28",
-  "date_human": "November 28, 2026",
+  "issue_no": 69,
+  "date_iso": "2026-11-29",
+  "date_human": "November 29, 2026",
   "notice": null,
   "lead": {
-    "kicker": "Runtimes",
-    "title": "llama.cpp ships builds b12820–b12823 with CUDA and ggml-zdnn fixes",
-    "summary": "Four builds landed on November 28, headlined by a fix for CUDA ADD_ID launches beyond 65535 tokens on NVIDIA and HIP, plus better zTensor memory visibility in the ggml-zdnn backend. The same build line is what Ollama v0.40.19 bundles via its llama-server bump, so the fixes propagate to the most common local stacks immediately.",
-    "source": "GitHub",
+    "kicker": "Hardware",
+    "title": "NVIDIA's RTX Spark compact desktops land from ASUS, Dell and MSI for local AI",
+    "summary": "NVIDIA expanded the RTX Spark platform beyond laptops with compact Windows desktops from ASUS, Dell and MSI, each pairing a 20-core Grace CPU with a Blackwell RTX GPU (6,144 CUDA cores), up to 128 GB of unified memory and up to 1 petaflop of AI performance. NVIDIA says the boxes run roughly 120B-parameter LLMs locally, with native CUDA, WSL Linux tools and Adobe/Blender/ComfyUI support; Acer, GIGABYTE and HP minis are listed as coming soon.",
+    "source": "Mondo News",
     "date": "2026-11-28",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12823",
-    "scout_source": "tools",
+    "url": "https://themondonews.com/technology/nvidia-rtx-spark-compact-desktop-now-available/",
+    "scout_source": "hardware",
     "image": "images/lead_2026-11-10.jpg"
   },
   "top_stories": [
     {
-      "title": "Beijing's AI ambitions under threat as models may fall behind by up to nine months",
-      "summary": "Tom's Hardware reports that tightened US export-control rules on renting overseas GPU compute are slowing Chinese AI labs, with Zhipu AI's GLM-5.5 release slipping and model gaps possibly widening from 3-6 to nine months. Access to Nvidia accelerators remains the binding constraint for local and lab-scale model development.",
-      "source": "Tom's Hardware",
-      "date": "2026-11-27",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown",
+      "title": "Strata 0.2.23 hits 360 tokens/s on RTX 5090 with DFlash 2 speculative decoding",
+      "summary": "The local inference engine's new release lifted chat generation on an RTX 5090 from 207.6 to 360.5 tokens/s and added a model file that fits a 12 GB VRAM GPU, with gains also on the RTX 5060 Ti 16GB, Strix Halo and Radeon R9700-class hardware.",
+      "source": "Joho no Todai",
+      "date": "2026-11-28",
+      "url": "https://joho-todai.com/en/strata-0-2-23-local-ai-inference-rtx-5090/",
       "scout_source": "hardware"
     },
     {
-      "title": "n8n 3.0 pre-release: self-hosters should prep via Migration Report before the stable jump",
-      "summary": "n8n 3.x builds (3.0.0–3.2.0) remain pre-releases with 2.49.x the current stable; npm installs stop working at 3.0. Breaking changes include mandatory Slack signing secrets, default encryption-key rotation and an expanded SSRF block list (adds 100.64.0.0/10), so backing up and clearing the Settings > Migration Report is the recommended path.",
-      "source": "n8n",
-      "date": "2026-11-27",
-      "url": "https://docs.n8n.io/changelog",
-      "scout_source": "selfhost"
+      "title": "Ollama v0.40.20-rc0 released with bumped llama-server",
+      "summary": "The pre-release follows v0.40.19, which added faster Inkling 2 short-history handling and compact MLX Engram history buffers.",
+      "source": "GitHub",
+      "date": "2026-11-28",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "scout_source": "tools"
     },
     {
-      "title": "Community benchmark: MTPLX beats mlx-serve and oMLX for Mac local inference, at a TTFT cost",
-      "summary": "A controlled r/LocalLLaMA comparison on an M5 Max (Inkling 2 Mini, same seeds/prompts) measured average decode of 85.0 / 73.8 / 57.6 tok/s for MTPLX / mlx-serve / oMLX, with vendor quant packs faster again. mlx-serve wins cold time-to-first-token (~1.5 s vs ~1.8 s), a practical tuning note for Mac homelab stacks.",
-      "source": "r/LocalLLaMA",
-      "date": "2026-11-27",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1y37hmk/i_tested_the_fastest_engines_for_inkling_2_mini",
-      "scout_source": "selfhost"
+      "title": "Intel Razor Lake-AX: first package photos show on-package LPDDR, up to 192 GB with MoB",
+      "summary": "Engineering-sample photos of the Strix/Gorgon Halo rival confirm on-package LPDDR up to 96 GB plus a board-memory design up to 192 GB, a 256-bit bus and a 32-Xe3P-core iGPU; arrival is expected in Q3 2027.",
+      "source": "HotHardware",
+      "date": "2026-11-28",
+      "url": "https://hothardware.com/news/intel-razor-lake-ax-192gb-ram-gorgon-halo",
+      "scout_source": "hardware"
     },
     {
-      "title": "Hugging Face launches AI Model Market Daily, a stock-board view of the model market",
-      "summary": "A new daily board ranks AI models on token sales, intelligence and security by combining official Hugging Face benchmark boards, SuperCLUE, LMArena, OpenRouter token sales and supply-chain scans. The November 27 snapshot tracked 885 models and ranked 211 open-weight models.",
-      "source": "Hugging Face",
-      "date": "2026-11-27",
-      "url": "https://huggingface.co/blog/FINAL-Bench/ai-model-market-daily-reading-ai-models-like-a-sto",
-      "scout_source": "official"
+      "title": "Orma: cognitive memory for local LLMs with zero query-time calls",
+      "summary": "An Apache-2.0, episode-first memory engine for local 3B-8B models retrieves with zero LLM inference, claiming 98.4% token reduction and 63.8 ms CPU latency on the full LoCoMo benchmark.",
+      "source": "Product Hunt",
+      "date": "2026-11-28",
+      "url": "https://www.producthunt.com/products/orma-3",
+      "scout_source": "tools"
     }
   ],
   "sections": [
@@ -52,44 +52,20 @@
       "title": "Open Weights & Models",
       "items": [
         {
-          "title": "KVAE-3.0 tokenizer family released for audio, image and video",
-          "image": "images/section_open_weights_models_2026-11-10.jpg",
-          "summary": "Kandinsky Lab's new latent-alignment tokenizers for diffusion pipelines: KVAE-2D-3.0 halves parameters at matched reconstruction quality, KVAE-3D-3.0 doubles video compression to 4x32x32 with 128 channels, and a 48 kHz stereo audio VAE beats Stable Audio 3 and LTX-2.5 in human-preference win rates. Code and weights are public.",
+          "title": "Lookers v1.2: fifteen open vision-language 'looker' models on nine bases (Qwen3.5, Gemma 4 and more)",
+          "summary": "AbstractPowered released fifteen VLM looker models (Lucia line on Qwen3.5, Ulisse line on Gemma 4, North-Micro-Vision, GLM-4.6V-Flash, plus new Anima Eyes 1B), each with Apache-2.0 and -nc releases, a reproducible TRAINING.md and a 'keeping objective' that holds each model near its base.",
           "source": "HuggingFace",
-          "date": "2026-11-27",
-          "url": "https://huggingface.co/blog/kandinskylab/kvae-3",
-          "scout_source": "opensource"
+          "date": "2026-11-28",
+          "url": "https://huggingface.co/blog/AbstractPowered/lookers-v1-2",
+          "scout_source": "opensource",
+          "image": "images/section_open_weights_models_2026-11-10.jpg"
         },
         {
-          "title": "hs-decide-1-flash: 0.8B decision model with image input and 131K context",
-          "summary": "A Qwen3.5-based decision model that returns probabilities for typed choice/score/yes-no questions in a single forward pass — no generated text. Adds image input and grows trained request length to 131,072 tokens; serves via vLLM, MLX or Transformers.",
+          "title": "OCC-4B: Apache-2.0 Qwen3.5-4B fine-tune for multi-turn assistant and tool use, full GGUF lineup",
+          "summary": "Image-text-to-text 4B model with GGUF variants from BF16 down to Q4_0 (2.61 GB), targeting llama.cpp and local inference; accepts text and images.",
           "source": "HuggingFace",
-          "date": "2026-11-27",
-          "url": "https://huggingface.co/hindsight-ai/hs-decide-1-flash",
-          "scout_source": "opensource"
-        },
-        {
-          "title": "OpenThai 2.2 OCR: 0.6B Thai/English document-to-Markdown model, 3x faster",
-          "summary": "A 0.6B fine-tune of NVIDIA Nemotron 3.5 Parse for Thai + English pages to Markdown with HTML tables. Beats Typhoon OCR V2 0.8B on Thai tables (+6.0) and printed text (+5.5), runs ~3x faster with the DFlash2 drafter (~8 GB VRAM); a 2M-param CPU-only text OCR ships alongside.",
-          "source": "HuggingFace",
-          "date": "2026-11-27",
-          "url": "https://huggingface.co/iapp/OpenThai2.2-OCR-Markdown-20261127",
-          "scout_source": "opensource"
-        },
-        {
-          "title": "Inkling-2-Mini-Unbound v3: uncensored reasoning model trims over-thinking",
-          "summary": "v3 of the drop-in uncensored variant of Thinking Machines' 26B Inkling 2 Mini. A Prime LoRA add-on trained only on harmless tasks cuts median thinking tokens from 344 to 184 and lifts hard debugging solves from 73.3% to 100%; same architecture, files and chat template, plus GGUF packs for llama.cpp.",
-          "source": "HuggingFace",
-          "date": "2026-11-27",
-          "url": "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound",
-          "scout_source": "opensource"
-        },
-        {
-          "title": "Qwen3.8-27B GGUF ecosystem expands: GSQ re-optimized Q2_K and NariQ ternary quants",
-          "summary": "Multiple local-inference quant packs for Qwen3.8-27B updated on November 27: Xylolabs re-optimized its Q2_K with GSQ (lower KL at the same size), joining nari-labs' NariQ 3.0/2.5/2.0 bpw builds (~10 GB at 3 bpw) and prism-ml's 1.76-bpw ternary Bonsai 2.5 27B (5.93 GB, 262K context) for llama.cpp and MLX.",
-          "source": "HuggingFace",
-          "date": "2026-11-27",
-          "url": "https://huggingface.co/Xylolabs/Qwen3.8-27B-GGUF",
+          "date": "2026-11-28",
+          "url": "https://huggingface.co/occ-ai/OCC-4B-GGUF",
           "scout_source": "opensource"
         }
       ]
@@ -98,28 +74,28 @@
       "title": "Tools & Runtimes",
       "items": [
         {
-          "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
-          "image": "images/section_tools_runtimes_2026-11-10.jpg",
-          "summary": "Tesseracted presents a 52 KB WebAssembly inference engine that runs Qwen3.5-2B entirely inside a browser tab, keeping local inference dependency-free and offline-capable, demonstrated with an in-browser experiments page.",
+          "title": "Show HN: WebBrain - open-source browser agent for local LLMs",
+          "summary": "A browser agent that runs against local inference stacks such as Ollama and llama.cpp, keeping agentic web browsing entirely on-device.",
+          "source": "GitHub",
+          "date": "2026-11-29",
+          "url": "https://github.com/webbrain-one/webbrain",
+          "scout_source": "tools",
+          "image": "images/section_tools_runtimes_2026-11-10.jpg"
+        },
+        {
+          "title": "Show HN: Preflight CLI - a local scanner for AI coding agent skills",
+          "summary": "An offline scanner that checks AI coding agent skill definitions, keeping agent skill files clean without cloud calls.",
           "source": "Hacker News",
           "date": "2026-11-28",
-          "url": "https://news.ycombinator.com/item?id=50673018",
+          "url": "https://news.ycombinator.com/item?id=50682134",
           "scout_source": "tools"
         },
         {
-          "title": "Show HN: Sentinel, a live monitoring tool for coding agent sabotage",
-          "summary": "Sentinel (run-llama/sentinel) checks whether coding agents were sabotaged via poisoned context or injected instructions, targeting local agent setups that need quick, on-machine validation of agent behavior.",
+          "title": "Show HN: Compunity - local LLM with monitoring",
+          "summary": "A local LLM setup bundled with built-in monitoring, shown on Hacker News.",
           "source": "Hacker News",
-          "date": "2026-11-27",
-          "url": "https://news.ycombinator.com/item?id=50671343",
-          "scout_source": "tools"
-        },
-        {
-          "title": "Show HN: WikiVectors makes any LLM smarter",
-          "summary": "A compact structured-knowledge layer that plugs into local LLMs to improve answer grounding without a heavyweight cloud retrieval stack — useful for offline RAG-style setups on constrained hardware.",
-          "source": "Hacker News",
-          "date": "2026-11-28",
-          "url": "https://news.ycombinator.com/item?id=50674887",
+          "date": "2026-11-29",
+          "url": "https://news.ycombinator.com/item?id=50683931",
           "scout_source": "tools"
         }
       ]
@@ -128,13 +104,43 @@
       "title": "Self-Hosted Stack",
       "items": [
         {
-          "title": "n8n still ships Node 26.13.0 in Docker images after November Node.js security release",
-          "image": "images/section_self_hosted_stack_2026-11-10.jpg",
-          "summary": "Stable 2.49.6 and next 2.50.1 images still bundle Node 26.13.0, missing the November Node.js HTTP/2/HTTPS security fixes. A community moderator confirms the bump to Node 26.13.1 is tracked in open PR #45157 with no announced date for a stable image.",
-          "source": "n8n community",
+          "title": "Community consensus forms on harnesses for long autonomous local coding tasks",
+          "summary": "A heavily-discussed r/LocalLLaMA thread converged on DSH and Oh My Pi for agent orchestration, and vLLM with 8 concurrent tasks on a single RTX PRO 6000 pushing nearly a billion tokens per day with Qwen3.8 27B; the winning pattern is a senior orchestrator dispatching granular sub-agents.",
+          "source": "r/LocalLLaMA",
           "date": "2026-11-27",
-          "url": "https://community.n8n.io/t/node-js-november-2026-security-release-eta-for-updated-n8n-docker-images/330939",
+          "url": "https://reddit.com/r/LocalLLaMA/comments/1xnw1s5/as_of_november_2026_what_is_the_best_harness_for",
+          "scout_source": "selfhost",
+          "image": "images/section_self_hosted_stack_2026-11-10.jpg"
+        },
+        {
+          "title": "n8n 2.50.3 ships a unified agent activity trace",
+          "summary": "The release merges thinking output and tool calls into one shared activity trace in the editor and shows stopped agent chat runs as a status line.",
+          "source": "n8n",
+          "date": "2026-11-27",
+          "url": "https://github.com/n8n-io/n8n/releases",
           "scout_source": "selfhost"
+        }
+      ]
+    },
+    {
+      "title": "Hardware & Edge",
+      "items": [
+        {
+          "title": "Weimob buys 5,000 Nvidia RTX PRO 5500 GPUs (84 GB GDDR7) for its own AI cluster",
+          "summary": "The Chinese SaaS provider disclosed a ~$59 million HKEX filing to deploy about 5,000 Blackwell-based RTX PRO 5500 workstation cards for multimodal local inference, cementing the card as the default route to serious Nvidia AI compute for Chinese buyers.",
+          "source": "Innopark IT",
+          "date": "2026-11-28",
+          "url": "https://www.innoparkit.com/weimob-builds-ai-cluster-5000-nvidia-rtx-pro-5500-gpus-november-28-2026",
+          "scout_source": "hardware",
+          "image": "images/section_hardware_edge_2026-11-10.jpg"
+        },
+        {
+          "title": "Benchmarks rank five RTX PRO Blackwell cards (16-96 GB) for local AI workloads",
+          "summary": "Hands-on tests with a 27B Qwen model show generation speed tracking memory bandwidth: about 12.9 tok/s on the 16 GB RTX PRO 2000, 32.3 on the 24 GB PRO 4000 and ~80 on the 96 GB PRO 6000, with the 32 GB RTX PRO 4500 the sensible stopping point for a single developer.",
+          "source": "Frontier Models",
+          "date": "2026-11-28",
+          "url": "https://frontiermodels.cc/video/nvidias-96gb-gpu-has-4-cheaper-cards-to-beat/",
+          "scout_source": "hardware"
         }
       ]
     }
@@ -144,116 +150,36 @@
       "title": "GitHub Trending · AI",
       "url": "https://github.com/trending",
       "link_label": "github.com/trending",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "items": [
-        {
-          "name": "elementalsouls/Claude-BugHunter",
-          "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "meta": "Python · 26.3k ★ · +1608 today"
-        },
-        {
-          "name": "obra/superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "meta": "Shell · 328.5k ★ · +922 today"
-        },
-        {
-          "name": "firecrawl/firecrawl",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "meta": "TypeScript · 211.8k ★ · +822 today"
-        },
-        {
-          "name": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "meta": "Python · 76.5k ★ · +675 today"
-        },
-        {
-          "name": "HKUDS/CLI-Anything",
-          "url": "https://github.com/HKUDS/CLI-Anything",
-          "meta": "Python · 67.1k ★ · +666 today"
-        },
-        {
-          "name": "jingyaogong/minimind",
-          "url": "https://github.com/jingyaogong/minimind",
-          "meta": "Python · 72.3k ★ · +660 today"
-        },
-        {
-          "name": "Tracer-Cloud/opensre",
-          "url": "https://github.com/Tracer-Cloud/opensre",
-          "meta": "Python · 16.2k ★ · +328 today"
-        },
-        {
-          "name": "google-labs-code/stitch-skills",
-          "url": "https://github.com/google-labs-code/stitch-skills",
-          "meta": "TypeScript · 13.6k ★ · +311 today"
-        },
-        {
-          "name": "cursor/plugins",
-          "url": "https://github.com/cursor/plugins",
-          "meta": "TypeScript · 20.0k ★ · +243 today"
-        },
-        {
-          "name": "openvinotoolkit/openvino",
-          "url": "https://github.com/openvinotoolkit/openvino",
-          "meta": "C++ · 13.0k ★ · +151 today"
-        }
+        {"name": "elementalsouls/Claude-BugHunter", "url": "https://github.com/elementalsouls/Claude-BugHunter", "meta": "Python · 27.5k ★ · +1367 today"},
+        {"name": "obra/superpowers", "url": "https://github.com/obra/superpowers", "meta": "Shell · 329.3k ★ · +819 today"},
+        {"name": "mjmirza/app-store-compliance", "url": "https://github.com/mjmirza/app-store-compliance", "meta": "Shell · 8.7k ★ · +908 today"},
+        {"name": "firecrawl/firecrawl", "url": "https://github.com/firecrawl/firecrawl", "meta": "TypeScript · 212.4k ★ · +717 today"},
+        {"name": "XiaoYouChR/Ghost-Downloader-3", "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3", "meta": "Python · 20.6k ★ · +654 today"},
+        {"name": "HKUDS/CLI-Anything", "url": "https://github.com/HKUDS/CLI-Anything", "meta": "Python · 67.7k ★ · +561 today"},
+        {"name": "mvanhorn/last30days-skill", "url": "https://github.com/mvanhorn/last30days-skill", "meta": "Python · 77.0k ★ · +513 today"},
+        {"name": "zhouxiaoka/autoclip", "url": "https://github.com/zhouxiaoka/autoclip", "meta": "Python · 18.2k ★ · +513 today"},
+        {"name": "jingyaogong/minimind", "url": "https://github.com/jingyaogong/minimind", "meta": "Python · 72.6k ★ · +395 today"},
+        {"name": "google-labs-code/stitch-skills", "url": "https://github.com/google-labs-code/stitch-skills", "meta": "TypeScript · 14.0k ★ · +293 today"}
       ]
     },
     "huggingface": {
       "title": "Models Trending (Hugging Face)",
       "url": "https://huggingface.co/models?sort=trending",
       "link_label": "huggingface.co/models",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "items": [
-        {
-          "name": "thinkingmachines/Inkling-2-Mini",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "meta": "26B open-weights reasoning model, text + images"
-        },
-        {
-          "name": "unsloth/Inkling-2-Mini-GGUF",
-          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-          "meta": "26B GGUF quants of Inkling 2 Mini for llama.cpp"
-        },
-        {
-          "name": "SulphurAI/Sulphur-3",
-          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-          "meta": "Trending general-purpose release"
-        },
-        {
-          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-          "meta": "27B ternary (1.76 bpw, 5.93 GB) agentic model, 262K context"
-        },
-        {
-          "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-          "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-          "meta": "Uncensored GGUF build of Inkling 2 Mini"
-        },
-        {
-          "name": "inworld/voice-isolator",
-          "url": "https://huggingface.co/inworld/voice-isolator",
-          "meta": "Audio-to-audio voice isolation model"
-        },
-        {
-          "name": "Lightricks/LTX-2.5",
-          "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "meta": "Fast image-to-video generation model"
-        },
-        {
-          "name": "llamaindex/OCRia-nano-1",
-          "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-          "meta": "Compact image-to-text OCR model"
-        },
-        {
-          "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-          "meta": "33B MoE (3B active) text-to-image model"
-        },
-        {
-          "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-          "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-          "meta": "Non-uniform GSQ/RCO GGUF quants of Inkling 2 Mini"
-        }
+        {"name": "thinkingmachines/Inkling-2-Mini", "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini", "meta": "26B image-text-to-text, top-trending open model"},
+        {"name": "unsloth/Inkling-2-Mini-GGUF", "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF", "meta": "GGUF quants of Inkling-2-Mini for llama.cpp"},
+        {"name": "SulphurAI/Sulphur-3", "url": "https://huggingface.co/SulphurAI/Sulphur-3", "meta": "trending release, 539k downloads"},
+        {"name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF", "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF", "meta": "27B ternary-quantized GGUF for text generation"},
+        {"name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF", "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF", "meta": "uncensored GGUF build of Inkling-2-Mini"},
+        {"name": "inworld/voice-isolator", "url": "https://huggingface.co/inworld/voice-isolator", "meta": "audio-to-audio voice isolation model"},
+        {"name": "Lightricks/LTX-2.5", "url": "https://huggingface.co/Lightricks/LTX-2.5", "meta": "image-to-video generation, 3.08M downloads"},
+        {"name": "llamaindex/OCRia-nano-1", "url": "https://huggingface.co/llamaindex/OCRia-nano-1", "meta": "nano OCR image-to-text model"},
+        {"name": "nvidia/Nemotron-Labs-Image-30B-A3B", "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B", "meta": "33B MoE text-to-image model"},
+        {"name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF", "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF", "meta": "26B mixed-precision GSQ+RCO GGUF, ~26.07B params"}
       ]
     }
   },
@@ -262,239 +188,94 @@
       "title": "Free on OpenRouter",
       "url": "https://openrouter.ai/models?max_price=0",
       "link_label": "Browse free models on OpenRouter →",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "items": [
-        {
-          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
-          "meta": "1.024M ctx"
-        },
-        {
-          "name": "Google: Gemma 4 26B A4B (free)",
-          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
-          "meta": "262K ctx"
-        },
-        {
-          "name": "Google: Gemma 4 31B (free)",
-          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
-          "meta": "262K ctx"
-        },
-        {
-          "name": "LiquidAI: LFM3-1.7B (free)",
-          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
-          "meta": "262K ctx"
-        },
-        {
-          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
-          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-          "meta": "256K ctx"
-        },
-        {
-          "name": "NVIDIA: Nemotron 3 Ultra (free)",
-          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
-          "meta": "1M ctx"
-        },
-        {
-          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
-          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
-          "meta": "1M ctx"
-        },
-        {
-          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
-          "meta": "1M ctx"
-        },
-        {
-          "name": "Particle AI: Particle-1 (free)",
-          "url": "https://openrouter.ai/particle-ai/particle-1:free",
-          "meta": "1.04858M ctx"
-        },
-        {
-          "name": "Recursive: Flint (free)",
-          "url": "https://openrouter.ai/recursive/flint-v1.0:free",
-          "meta": "262K ctx"
-        }
+        {"name": "Baidu: ERNIE-5.5-Flash-Preview (free)", "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free", "meta": "1.024M ctx"},
+        {"name": "Google: Gemma 4 26B A4B (free)", "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free", "meta": "262K ctx"},
+        {"name": "Google: Gemma 4 31B (free)", "url": "https://openrouter.ai/google/gemma-4-31b-it:free", "meta": "262K ctx"},
+        {"name": "LiquidAI: LFM3-1.7B (free)", "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free", "meta": "262K ctx"},
+        {"name": "NVIDIA: Nemotron 3 Nano Omni (free)", "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "meta": "256K ctx"},
+        {"name": "NVIDIA: Nemotron 3 Ultra (free)", "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free", "meta": "1M ctx"},
+        {"name": "NVIDIA: Nemotron 3.5 Lightning (free)", "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free", "meta": "1M ctx"},
+        {"name": "NVIDIA: Nemotron 3.5 Super VL (free)", "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free", "meta": "1M ctx"},
+        {"name": "Particle AI: Particle-1 (free)", "url": "https://openrouter.ai/particle-ai/particle-1:free", "meta": "1.04858M ctx"},
+        {"name": "Recursive: Flint (free)", "url": "https://openrouter.ai/recursive/flint-v1.0:free", "meta": "262K ctx"}
       ]
     },
     "opencode_zen": {
       "title": "Free on OpenCode Zen",
       "url": "https://opencode.ai/docs/zen/",
       "link_label": "See the full Zen catalog →",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "items": [
-        {
-          "name": "Big Pickle",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "big-pickle"
-        },
-        {
-          "name": "Tidepool Alpha Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "tidepool-alpha-free"
-        },
-        {
-          "name": "Seaglass Alpha Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "seaglass-alpha-free"
-        },
-        {
-          "name": "Iceman Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "iceman-free"
-        },
-        {
-          "name": "DeepSeek V4.1 Flash Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "deepseek-v4.1-flash-free"
-        },
-        {
-          "name": "Beam Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "beam-free"
-        },
-        {
-          "name": "Flint 40B Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "flint-40b-free"
-        },
-        {
-          "name": "Hy4 flash Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "hy4-flash-free"
-        },
-        {
-          "name": "MiMo-V2.6-Flash Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "mimo-v2.6-flash-free"
-        },
-        {
-          "name": "Nemotron 3.5 Lightning Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "nemotron-3.5-lightning-free"
-        },
-        {
-          "name": "Nemotron 3.5 Super VL Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "nemotron-3.5-super-vl-free"
-        },
-        {
-          "name": "Jev 1.13 Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "jev-1.13-free"
-        }
+        {"name": "Big Pickle", "url": "https://opencode.ai/docs/zen/", "meta": "big-pickle"},
+        {"name": "Tidepool Alpha Free", "url": "https://opencode.ai/docs/zen/", "meta": "tidepool-alpha-free"},
+        {"name": "Seaglass Alpha Free", "url": "https://opencode.ai/docs/zen/", "meta": "seaglass-alpha-free"},
+        {"name": "Iceman Free", "url": "https://opencode.ai/docs/zen/", "meta": "iceman-free"},
+        {"name": "DeepSeek V4.1 Flash Free", "url": "https://opencode.ai/docs/zen/", "meta": "deepseek-v4.1-flash-free"},
+        {"name": "Beam Free", "url": "https://opencode.ai/docs/zen/", "meta": "beam-free"},
+        {"name": "Flint 40B Free", "url": "https://opencode.ai/docs/zen/", "meta": "flint-40b-free"},
+        {"name": "Hy4 flash Free", "url": "https://opencode.ai/docs/zen/", "meta": "hy4-flash-free"},
+        {"name": "MiMo-V2.6-Flash Free", "url": "https://opencode.ai/docs/zen/", "meta": "mimo-v2.6-flash-free"},
+        {"name": "Nemotron 3.5 Lightning Free", "url": "https://opencode.ai/docs/zen/", "meta": "nemotron-3.5-lightning-free"},
+        {"name": "Nemotron 3.5 Super VL Free", "url": "https://opencode.ai/docs/zen/", "meta": "nemotron-3.5-super-vl-free"},
+        {"name": "Jev 1.13 Free", "url": "https://opencode.ai/docs/zen/", "meta": "jev-1.13-free"}
       ]
     }
   },
   "quick_hits": [
     {
-      "title": "TechRadar's Black Friday 2026 picks for AI mini PCs that run local LLMs",
-      "summary": "Six tested mini PCs for offline LLM work, led by the 192GB GMKtec EVO-X5 Pro (Ryzen AI Max+ PRO 495), with Black Friday cuts on GMKtec, Geekom, MSI and Minisforum units.",
-      "source": "TechRadar",
-      "date": "2026-11-28",
-      "url": "https://www.techradar.com/pro/deals-on-mini-pcs-that-can-run-local-llms-i-tested-six-that-take-ai-processing-to-the-next-level",
-      "scout_source": "hardware"
+      "title": "ShowNow: fine-grained speculative streaming cuts world-model latency from 620 to 208 ms",
+      "source": "HuggingFace",
+      "url": "https://huggingface.co/papers/2611.34693",
+      "scout_source": "research"
     },
     {
-      "title": "Hugging Face joins White Circle post-training competition with $1.5M compute and $200k+ prizes",
-      "summary": "Dec 1-10, two tracks: best post-trained models or improving Halo's Hugging Face integrations; solo entries or teams up to 4.",
-      "source": "Hugging Face",
-      "date": "2026-11-27",
-      "url": "https://x.com/huggingface/status/2126319136766611630",
-      "scout_source": "x"
+      "title": "Uncensored DeepSeek V4.1 Flash 1017: cheapest/fastest API comparison published",
+      "source": "HuggingFace",
+      "url": "https://huggingface.co/blog/OpenUncensored/cheapest-fastest-uncensored-deepseek-api",
+      "scout_source": "opensource"
     },
     {
-      "title": "swyx: frontier lab count roughly doubling yearly since 2023",
-      "summary": "Notes a revitalized Google DeepMind with 'tibo' and 'Neon', and calls 'model neurodiversity' a key macro factor for agent-lab economics.",
-      "source": "X (swyx)",
-      "date": "2026-11-27",
-      "url": "https://x.com/swyx/status/2126352854394790172",
-      "scout_source": "x"
+      "title": "Show HN: interactive model benchmarks from routing real development work",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50684905",
+      "scout_source": "tools"
     },
     {
-      "title": "omarsar0: recursive collective intelligence paper on agent swarms",
-      "summary": "Agent teams outperform solo or majority-vote baselines only when agents hold complementary knowledge, with recursive self-improvement across generations on PlanBench and Hanabi.",
-      "source": "X (omarsar0)",
-      "date": "2026-11-27",
-      "url": "https://x.com/omarsar0/status/2126349232818753661",
-      "scout_source": "x"
-    },
-    {
-      "title": "LMSYS/SGLang: Intel Xeon CPUs and Intel GPUs made first-class inference platforms",
-      "summary": "Technical deep-dive on heterogeneous inference for serving large open-weight models on diverse local hardware.",
-      "source": "X (lmsysorg)",
-      "date": "2026-11-27",
-      "url": "https://x.com/lmsysorg/status/2126365316833755432",
-      "scout_source": "x"
-    },
-    {
-      "title": "_philschmid: experimental deep-research skill for Gemini 4 Neon turns coding agents into researchers",
-      "summary": "A compact 16-line skill preferred in blind evals.",
-      "source": "X (_philschmid)",
-      "date": "2026-11-27",
-      "url": "https://x.com/_philschmid/status/2126312943520243885",
-      "scout_source": "x"
-    },
-    {
-      "title": "Karpathy on dynamic 'digital twin' virtual models of physical systems",
-      "summary": "Comments positively on dynamic virtual models of physical systems, or even an entire country.",
-      "source": "X (karpathy)",
-      "date": "2026-11-27",
-      "url": "https://x.com/karpathy/status/2126347015198302437",
-      "scout_source": "x"
-    },
-    {
-      "title": "Two 2048-bit RSA keys, one GCD, both broken: check your own public keys in the browser",
-      "summary": "FINAL-Bench explains single-GCD factoring of shared-factor RSA keys with a browser-based checker, for auditing supply-chain hygiene of models and dependencies.",
-      "source": "Hugging Face",
-      "date": "2026-11-27",
-      "url": "https://huggingface.co/blog/FINAL-Bench/two-2048-bit-rsa-keys-one-gcd-both-broken-check-yo",
-      "scout_source": "official"
-    },
-    {
-      "title": "Organ-on-Chip: Italian deep tech opens new frontiers in oncology research",
-      "summary": "A tumor reproduced inside a miniaturized device to study disease and evaluate therapies, with Politecnico di Milano contributing.",
-      "source": "La Tech Made in Italy",
-      "date": "2026-11-27",
-      "url": "https://www.latechmadeinitaly.com/organ-on-chip-deep-tech-made-in-italy/",
-      "scout_source": "italia"
-    },
-    {
-      "title": "Data centers: Italy can triple its capacity by 2030, two years to attract investments",
-      "summary": "A national steering committee could bring Italy from 0.6 GW to its full 1.9 GW of served IT capacity, citing its Mediterranean cable position.",
-      "source": "AI4Business",
-      "date": "2026-11-27",
-      "url": "https://www.ai4business.it/data-center/data-center-litalia-puo-triplicare-la-capacita-entro-il-2030-due-anni-per-attrarre-investimenti/",
-      "scout_source": "italia"
-    },
-    {
-      "title": "European AI Gigafactories: new delay for the EUR 30 billion plan",
-      "summary": "EuroHPC pushed the large-scale gigafactory tender to December 30, 2026 and medium ones to February 4, 2027; seven infrastructures targeted with at least EUR 20B private capital.",
-      "source": "AI4Business",
-      "date": "2026-11-27",
-      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-gigafactories-europee-nuovo-rinvio-per-il-piano-da-30-miliardi/",
-      "scout_source": "italia"
-    },
-    {
-      "title": "Zerith closes round worth several hundred million yuan for physical-AI robotics",
-      "summary": "Hefei-based robotics and manipulation-software company backed by Zero2IPO Capital, Xizhou International, Zhuoyuan Asia and Jack Group.",
-      "source": "TechStartups",
-      "date": "2026-11-27",
-      "url": "https://techstartups.com/2026-11-27/startup-funding-news-today-november-27-2026-altair-semiconductor-zerith-vector-singularity-more",
+      "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026-11-28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "scout_source": "funding"
     },
     {
-      "title": "Pliant secures over €200M in debt financing to scale European AI-native ERP/payments",
-      "summary": "Scales the payments/ERP business alongside earlier IVP-backed equity rounds.",
-      "source": "Tech.eu",
-      "date": "2026-11-27",
-      "url": "https://tech.eu/2026-11-27/europe-s-tech-ecosystem-demands-decisive-action-on-ukraine-eu-proposes-50bn-equity-fund-and-pliant-secures-over-200m",
+      "title": "Agon closes ~$70M Series A at a $450M valuation led by Northzone",
+      "source": "AI Funding Tracker",
+      "url": "https://aifundingtracker.com/agon-funding/",
       "scout_source": "funding"
+    },
+    {
+      "title": "Italy gets its first national data center guidelines as MIMIT sends framework to regions",
+      "source": "StartupItalia",
+      "url": "https://startupitalia.eu/tech/data-center-linee-guida-mimit/",
+      "scout_source": "italia"
+    },
+    {
+      "title": "Polytechnic of Turin counts 722 social-impact innovative startups in Italy",
+      "source": "StartupItalia",
+      "url": "https://startupitalia.eu/startup/startup-innovative-impatto-sociale-numeri/",
+      "scout_source": "italia"
+    },
+    {
+      "title": "Paul Graham on why startup partnerships are 'a waste of time'",
+      "source": "StartupItalia",
+      "url": "https://startupitalia.eu/tech/paul-graham-su-partnership-startup/",
+      "scout_source": "italia"
     }
   ],
   "spiked": {
-    "low signal": 13,
-    "out of window": 15,
-    "same story": 1,
-    "already ran": 8
+    "already ran": 6,
+    "out of window": 14,
+    "low signal": 1
   }
 }
